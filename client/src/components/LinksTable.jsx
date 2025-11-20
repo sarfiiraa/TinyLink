@@ -32,7 +32,7 @@ const LinksTable = ({ links, apiUrl, onLinkDeleted }) => {
 
     // --- Copy Logic ---
     const handleCopy = (code) => {
-        const shortUrl = `http://localhost:5000/${code}`;
+        const shortUrl = `https://tiny-link-one.vercel.app/${code}`;
         navigator.clipboard.writeText(shortUrl);
         alert(`Copied: ${shortUrl}`);
     };
